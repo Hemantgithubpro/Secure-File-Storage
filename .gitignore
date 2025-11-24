@@ -1,0 +1,77 @@
+# Build directories
+build/
+cmake-build-*/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Compiled executables
+server
+client
+*.out
+*.exe
+
+# Object files
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+
+# Database files (runtime generated)
+db/secure_storage.db
+db/*.db
+db/*.db-journal
+db/*.db-shm
+db/*.db-wal
+
+# Encrypted file storage (runtime generated)
+data/encrypted_files/*
+!data/encrypted_files/.gitkeep
+data/*.tmp
+data/temp_*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Core dumps
+core
+core.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+temp/
+tmp/
+
+# Package files
+*.tar.gz
+*.zip
+*.7z
+
+# System files
+.DS_Store
+Thumbs.db
